@@ -1,7 +1,9 @@
 
 ### Hello there! I'm Peter 👋
-> Helping people make sense of their data 
-- **Data School Coach** at [The information Lab](https://www.theinformationlab.co.uk/)
+
+**Data School Coach** at [The Information Lab](https://www.theinformationlab.co.uk/)
+  > Helping people make sense of their data
+  
 - Experienced coach training our newest Consultants in all things analytics
 - Skills: Data Analysis, Data Visualisation, Data Transformation, Tableau, Alteryx, Power BI, SQL
 - BSc in *Economics* from The University of Warwick
